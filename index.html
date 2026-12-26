@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#140d07">
 <meta name="robots" content="noindex, nofollow">
-<title>هدية ❤️</title>
+<title>هدية 🤎</title>
 
 <!-- ══════════════════════════════════════════════════════════════
      ⚙️  بلوك الإعدادات — كل حاجة تعدلها موجودة هنا و خلاص
@@ -21,7 +21,7 @@ const CONFIG = {
 
   /* ─── ٢) كلمة السر (شاشة البداية) ──────────────────────────── */
   secretWord: "682024",         // الكلمة السرية اللي لازم تتكتب عشان الصفحة تفتح
-  secretHint: "اكتبي الكلمة اللي بينا ❤️",  // السطر الصغير اللي تحت الخانة
+  secretHint: "اكتبي الكلمة اللي بينا 🤎",  // السطر الصغير اللي تحت الخانة
   secretError: "التاريخ مش مظبوط", // رسالة لو الكلمة غلط
 
   /* ─── ٣) تاريخ البداية (العداد) ────────────────────────────── */
@@ -30,14 +30,14 @@ const CONFIG = {
   startDate: "2024-08-06T00:00:00",
 
   /* ─── ٤) نصوص الصفحة ───────────────────────────────────────── */
-  pageTitle: "هدية ❤️",                     // اسم الصفحة في التاب
+  pageTitle: "هدية 🤎",                     // اسم الصفحة في التاب
   heroKicker: "حبيب عمري 🤎🍒",                    // الكلمة الصغيرة فوق العنوان
   heroTitle: "كل لحظة معاكي هي عمر جديد",   // العنوان الكبير
-  dateSuffix: "❤️",                          // الحاجة اللي جنب التاريخ
+  dateSuffix: "🤎",                          // الحاجة اللي جنب التاريخ
 
   /* ─── ٥) الرسالة الأولى (ورقة الكارت) ──────────────────────── */
   letterText: "انا اكتر واحد ف الدنيا دي بخاف عليكي من اي حاجه بخاف عليكي من عيون الناس ليكي بحبك حب عمري م كنت أتوقعه بحب فيكي حنيتك وطيبه قلبك و شكلك\n\nبحبو اوي وبجد انتي حلوه اوي ي احلى حمصاني ف حياتي\n\nبحبك بحب فيكي طبعك بحب فيكي كل حاجه بتممنا من ربنا يخليكي ليا بجد علشان مقدرش اعيش من غيرك وربنا م يحرمني منك يعمري\n\nوربنا يسعدنا ف حياتنا الايام الجايه\n\nربنا يخليكى ليا ي حته من عمري",
-  letterButton: "♥ دوسي هنا",
+  letterButton: "🤎 دوسي هنا",
 
   /* ─── ٦) الأغنية ───────────────────────────────────────────── */
   songTitle: "أغنيتنا الخاصة",      // اسم الأغنية اللي فوق المشغّل
@@ -86,7 +86,7 @@ const CONFIG = {
   ],
 
   /* ─── ٩) الرسالة الأخيرة و التوقيع ─────────────────────────── */
-  finalText: "و في الآخر، مهما الأيام جرّبت، هفضل أحبك. وعد مني: هفضل جنبك في الحلو و الوحش، و هحاول كل يوم أكون أحسن ليكي ❤️",
+  finalText: "و في الآخر، مهما الأيام جرّبت، هفضل أحبك. وعد مني: هفضل جنبك في الحلو و الوحش، و هحاول كل يوم أكون أحسن ليكي 🤎",
   signature: "بحبك دايمًا",         // السطر الأخير قبل الأسماء
   signatureDate: false,            // true = يظهر التاريخ النهارده تحت التوقيع
 
@@ -435,7 +435,7 @@ body{
 <section id="screen-letter" class="screen screen--letter">
   <article class="paper">
     <p class="paper-text" id="letterText"></p>
-    <button class="btn-heart" id="letterBtn" type="button">♥ دوسي هنا</button>
+    <button class="btn-heart" id="letterBtn" type="button">🤎 دوسي هنا</button>
   </article>
 </section>
 
@@ -483,7 +483,7 @@ body{
       <audio id="audio" preload="metadata" playsinline></audio>
     </section>
 
-    <div class="divider reveal"><span>❤</span></div>
+    <div class="divider reveal"><span>🤎</span></div>
 
     <section class="reveal">
       <h2 class="section-title" id="photosTitle"></h2>
@@ -535,7 +535,7 @@ body{
   $('heroKicker').textContent = CONFIG.heroKicker || 'حبيب عمري 🤎🍒';
   $('heroTitle').textContent = CONFIG.heroTitle || '';
   $('letterText').textContent = CONFIG.letterText || '';
-  $('letterBtn').textContent = CONFIG.letterButton || '♥ دوسي هنا';
+  $('letterBtn').textContent = CONFIG.letterButton || '🤎 دوسي هنا';
   $('songTitle').textContent = CONFIG.songTitle || 'أغنيتنا الخاصة';
   $('songSub').textContent = CONFIG.songSub || '';
   $('photosTitle').textContent = CONFIG.photosTitle || 'صورنا';
@@ -621,7 +621,7 @@ body{
     CONFIG.photos.forEach(function (p, i) {
       var fig = document.createElement('figure'); fig.className = 'shot';
       var ph = document.createElement('div'); ph.className = 'ph';
-      ph.innerHTML = '<span>❤</span>';
+      ph.innerHTML = '<span>🤎</span>';
       fig.appendChild(ph);
       if (p && p.src) {
         var img = document.createElement('img');
@@ -745,7 +745,7 @@ body{
     bg.appendChild(d);
   }
   for (var j = 0; j < 12; j++) {
-    var h = document.createElement('span'); h.className = 'heart'; h.textContent = ['❤','🍒','💕'][Math.floor(Math.random() * 3)];
+    var h = document.createElement('span'); h.className = 'heart'; h.textContent = ['🤎','🍒'][Math.floor(Math.random() * 2)];
     h.style.left = (Math.random() * 96) + '%';
     h.style.bottom = '-40px';
     h.style.animationDuration = (16 + Math.random() * 14).toFixed(1) + 's';
@@ -756,7 +756,7 @@ body{
 
   /* ── لو الكلمة السرية فاضية، الشاشة تفتح على طول ── */
   if (!String(CONFIG.secretWord || '').trim()) {
-    $('secretHint').textContent = 'دوسي على السهم و ادخلي ❤️';
+    $('secretHint').textContent = 'دوسي على السهم و ادخلي 🤎';
   }
 })();
 </script>
